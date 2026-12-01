@@ -11,6 +11,6 @@ Community projects built around the [KrakenD API Gateway](https://www.krakend.io
 
 ## Looking for KrakenD itself?
 
-- KrakenD Community Edition: [github.com/krakend/krakend-ce](https://github.com/krakend/krakend-ce)
+- KrakenD open source: [krakend.io/open-source](https://www.krakend.io/open-source/) and [github.com/krakend/krakend-ce](https://github.com/krakend/krakend-ce)
 - Documentation: [krakend.io/docs](https://www.krakend.io/docs/)
 - Enterprise support: [krakend.io/support](https://www.krakend.io/support/)
