@@ -8,6 +8,7 @@ Community projects built around the [KrakenD API Gateway](https://www.krakend.io
 ## Projects
 
 - [krakend-community-operator](https://github.com/krakend-contrib/krakend-community-operator) — Community Kubernetes operator that deploys KrakenD from Custom Resources.
+- [awesome-krakend](https://github.com/krakend-contrib/awesome-krakend) — A list of community tools, middlewares, charts and learning material for KrakenD.
 
 ## Looking for KrakenD itself?
 
